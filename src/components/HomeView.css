@@ -1,0 +1,161 @@
+.home-view {
+  display: grid;
+  gap: 1rem;
+  color: #fdf7ea;
+}
+
+.home-view__hero {
+  padding: 0.5rem 0 0.25rem;
+}
+
+.home-view__name {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #6bb4ff;
+  font-weight: 700;
+}
+
+.home-view__tagline {
+  margin: 0.15rem 0 0;
+  color: #d8d0c0;
+}
+
+.home-view__tree {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.6rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.home-view__root {
+  margin: 0 0 0.5rem;
+  color: #69d66f;
+  font-weight: 700;
+}
+
+.home-view__entries {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.home-view__entry {
+  border: none;
+  background: transparent;
+  color: #fdf7ea;
+  text-align: left;
+  padding: 0.35rem 0.25rem;
+  cursor: pointer;
+  font-family: 'Ubuntu Mono', 'JetBrains Mono', monospace;
+  border-radius: 0.35rem;
+}
+
+.home-view__entry:hover {
+  color: #ffbf5f;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.home-view__entry:focus-visible {
+  color: #ffbf5f;
+  outline: 2px solid #ffbf5f;
+  outline-offset: 2px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.home-view__entry-label {
+  display: inline-block;
+}
+
+.home-view__command-panel {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.6rem;
+  padding: 0.9rem 1rem;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.home-view__command-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.65rem;
+  color: #69d66f;
+}
+
+.home-view__prompt {
+  color: #6bb4ff;
+}
+
+.home-view__command {
+  color: #fdf7ea;
+}
+
+.home-view__status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #d8d0c0;
+}
+
+.home-view__status-dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 999px;
+  background: #ffbf5f;
+  animation: pulse 1s infinite;
+}
+
+.home-view__content h2 {
+  margin: 0 0 0.4rem;
+  color: #ffbf5f;
+  font-size: 1rem;
+}
+
+.home-view__content p,
+.home-view__hint {
+  margin: 0 0 0.4rem;
+  color: #fdf7ea;
+}
+
+.home-view__content ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.1rem;
+  color: #d8d0c0;
+}
+
+@media (min-width: 760px) {
+  .home-view {
+    grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.25fr);
+  }
+
+  .home-view__hero {
+    grid-column: 1 / -1;
+  }
+
+  .home-view__tree {
+    grid-column: 1;
+  }
+
+  .home-view__command-panel {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-view__hero {
+    padding-top: 0;
+  }
+
+  .home-view__entry {
+    padding-inline: 0.1rem;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}

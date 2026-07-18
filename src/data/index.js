@@ -1,0 +1,9 @@
+export { personalInfo } from './personal.js';
+export { about } from './about.js';
+export { skills } from './skills.js';
+export { experience } from './experience.js';
+export { projects } from './projects.js';
+export { coursework } from './coursework.js';
+export { contact } from './contact.js';
+export { resume } from './resume.js';
+export { footer } from './footer.js';

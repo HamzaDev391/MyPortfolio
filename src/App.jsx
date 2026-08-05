@@ -6,6 +6,7 @@ import ExperienceSection from './components/sections/ExperienceSection'
 import EducationSection from './components/sections/EducationSection'
 import FeaturedProjectsSection from './components/sections/FeaturedProjectsSection'
 import BeyondCodeSection from './components/sections/BeyondCodeSection'
+import Footer from './components/layout/Footer'
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
             <FeaturedProjectsSection />
             <BeyondCodeSection />
       </main>
+      <Footer />
     </>
   )
 }

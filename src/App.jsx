@@ -1,7 +1,5 @@
-import TerminalShell from './components/TerminalShell'
-
 function App() {
-  return <TerminalShell />
+  return null
 }
 
 export default App

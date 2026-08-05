@@ -5,6 +5,7 @@ import SkillsSection from './components/sections/SkillsSection'
 import ExperienceSection from './components/sections/ExperienceSection'
 import EducationSection from './components/sections/EducationSection'
 import FeaturedProjectsSection from './components/sections/FeaturedProjectsSection'
+import BeyondCodeSection from './components/sections/BeyondCodeSection'
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
             <ExperienceSection />
             <EducationSection />
             <FeaturedProjectsSection />
+            <BeyondCodeSection />
       </main>
     </>
   )

@@ -3,6 +3,8 @@ import HeroSection from './components/sections/HeroSection'
 import AboutSection from './components/sections/AboutSection'
 import SkillsSection from './components/sections/SkillsSection'
 import ExperienceSection from './components/sections/ExperienceSection'
+import EducationSection from './components/sections/EducationSection'
+import FeaturedProjectsSection from './components/sections/FeaturedProjectsSection'
 
 function App() {
   return (
@@ -13,6 +15,8 @@ function App() {
             <AboutSection />
             <SkillsSection />
             <ExperienceSection />
+            <EducationSection />
+            <FeaturedProjectsSection />
       </main>
     </>
   )

@@ -2,6 +2,7 @@ import Navbar from './components/navigation/Navbar'
 import HeroSection from './components/sections/HeroSection'
 import AboutSection from './components/sections/AboutSection'
 import SkillsSection from './components/sections/SkillsSection'
+import ExperienceSection from './components/sections/ExperienceSection'
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
           <HeroSection />
             <AboutSection />
             <SkillsSection />
+            <ExperienceSection />
       </main>
     </>
   )
